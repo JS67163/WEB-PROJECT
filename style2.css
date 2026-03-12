@@ -1,0 +1,54 @@
+<html>
+    <link rel="stylesheet" href="style.css">
+    <head>
+        <title>THE LAST 10 SUPERBOWL WINNERS</title>
+    </head>
+    <body>
+        <img src="Throphy.png"  id = "throphy">
+        <H1>THE LAST 10 SUPERBOWL WINNERS</H1>
+        <table>
+            <tr>
+                <th>YEAR</th>
+                <th>TEAM</th>
+                <th>YEAR</th>
+                <th>TEAM</th>
+            </tr>
+            <tr>
+                <td>2026</td>
+                <td><a href="https://www.foxsports.com/nfl/2026-super-bowl-lx-seattle-seahawks-vs-new-england-patriots-feb-08-2026-game-boxscore-11036" target="_blank"> Seattle Seahawks</a>
+                <td>2025</td>
+                <td><a href="https://www.foxsports.com/nfl/2025-super-bowl-lix-kansas-city-chiefs-vs-philadelphia-eagles-feb-09-2025-game-boxscore-10702" target="_blank">Philadelphia Eagles</a></td>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td><a href="https://www.foxsports.com/nfl/2024-super-bowl-lviii-san-francisco-49ers-vs-kansas-city-chiefs-feb-11-2024-game-boxscore-10366" target="_blank">Kansas City Chiefs</a></td>
+                <td>2023</td>
+                <td><a href="https://www.foxsports.com/nfl/2023-super-bowl-lvii-kansas-city-chiefs-vs-philadelphia-eagles-feb-12-2023-game-boxscore-10032" target="_blank">Kansas City Chiefs</a></td>
+              </tr>
+              <tr>
+                <td>2022</td>
+                <td><a href="https://www.foxsports.com/nfl/super-bowl-los-angeles-rams-vs-cincinnati-bengals-feb-13-2022-game-boxscore-9698" target="_blank">Los Angeles Rams</a></td>
+                <td>2021</td>
+                <td><a href="https://www.foxsports.com/nfl/super-bowl-kansas-city-chiefs-vs-tampa-bay-buccaneers-feb-07-2021-game-boxscore-9363" target="_blank">Tampa Bay Buccaneers</a></td>
+              </tr>
+              <tr>
+                <td>2020</td>
+                <td><a href="https://www.foxsports.com/nfl/super-bowl-san-francisco-49ers-vs-kansas-city-chiefs-feb-02-2020-game-boxscore-9027" target="_blank">Kansas City Chiefs</a></td>
+                <td>2019</td>
+                <td><a href="https://www.foxsports.com/nfl/super-bowl-new-england-patriots-vs-los-angeles-rams-feb-03-2019-game-boxscore-8694" target="_blank">New England Patriots</a></td>
+              </tr>
+              <tr>
+                <td>2018</td>
+                <td><a href="https://www.google.com/search?gs_lcrp=EgZjaHJvbWUqDQgAEAAYkQIYgAQYigUyDQgAEAAYkQIYgAQYigUyBggBEEUYOTIMCAIQABhDGIAEGIoFMgwIAxAAGEMYgAQYigUyCggEEAAYsQMYgAQyDAgFEC4YQxiABBiKBTIKCAYQABixAxiABDIKCAcQABixAxiABDIHCAgQABiABDIKCAkQLhixAxiABNIBCDY1NDRqMGoxqAIAsAIA&ie=UTF-8&oq=2018&q=2018+super+bowl+score&rlz=1C1GCEB_enUS1123US1123&safe=active&sourceid=chrome#sie=m;/m/0wk6xgg;6;/m/059yj;dt;fp;1;;;;-1" target="_blank">Philadelphia Eagles</a></td>
+                <td>2017</td>
+                <td><a href="https://www.google.com/search?q=2017+super+bowl+score&safe=active&sca_esv=517629e0db3c0ca4&rlz=1C1GCEB_enUS1123US1123&sxsrf=ANbL-n60H5Yt6deaezNobHYIA66VTRxVuA%3A1773240895040&ei=P4KxabOVAumAqtsP5fLx2QE&biw=1815&bih=812&ved=0ahUKEwjzsJmNjZiTAxVpgGoFHWV5PBsQ4dUDCBE&uact=5&oq=2017+super+bowl+score&gs_lp=Egxnd3Mtd2l6LXNlcnAiFTIwMTcgc3VwZXIgYm93bCBzY29yZTIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeSOwHUIsDWPIFcAF4AZABAJgB4AGgAeABqgEDMi0xuAEDyAEA-AEBmAICoALqAcICBxAjGLADGCfCAgoQABiwAxjWBBhHwgINEAAYgAQYsAMYQxiKBcICDhAAGLADGOQCGNYE2AEBwgITEC4YgAQYsAMYQxjIAxiKBdgBAZgDAIgGAZAGEboGBggBEAEYCZIHBTEuMC4xoAfkBbIHAzItMbgH4wHCBwUwLjEuMcgHCIAIAA&sclient=gws-wiz-serp#sie=m;/m/0nb2t_r;6;/m/059yj;dt;fp;1;;;;-1"target="_blank">New England Patriots</a></td>
+            </tr>
+          </table>
+          <br>
+          <img src="Winners.avif"  id = "winners">
+          <br>
+          <a href="About us.html" id="abtus">ABOUT US</a><img src="NFL LOGO.png" id="NFL"><img src="NFL LOGO.png" id="NFL2"><a href="Why it matters.html" id="WIM">WHY IT MATTERS</a>
+    </body>
+
+
+</html>

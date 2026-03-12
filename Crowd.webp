@@ -1,0 +1,14 @@
+<html>
+    <link rel="stylesheet" href="style2.css">
+    <title>ABOUT US</title>
+    <h1>ABOUT US</h1>
+    <body>
+        <p>The NFL is a professional sports league founded in 1920 in Canton, Ohio. It organizes and oversees all major American football competition at the highest level. Teams are split into two conferences:</p>
+        <ul>
+        <li>AFC (American Football Conference)</li>
+        <li>NFC(National Football Conference)</li>
+        </ul>
+        <p>Each season ends with the Super Bowl, where the AFC and NFC champions face off.</p>
+        <img src="NFC.png" id="NFC"><img src="AFC.png" id="AFC">
+    </body>
+</html>
